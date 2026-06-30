@@ -1,0 +1,34 @@
+{
+  "name": "deskription-podman-desktop-extension",
+  "displayName": "Deskription",
+  "description": "Podman Desktop extension rendering Kubernetes resources from Deskription definitions",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "build:definitions": "node scripts/build-definitions.mjs",
+    "build": "npm run build:definitions && concurrently \"npm run -w packages/frontend build\" \"npm run -w packages/backend build\"",
+    "watch": "concurrently \"npm run -w packages/frontend watch\" \"npm run -w packages/backend watch\"",
+    "format:check": "prettier --check \"**/src/**/*.{ts,svelte}\"",
+    "format:fix": "prettier --write \"**/src/**/*.{ts,svelte}\"",
+    "typecheck:shared": "tsc --noEmit --project packages/shared",
+    "typecheck:frontend": "tsc --noEmit --project packages/frontend",
+    "typecheck:backend": "tsc --noEmit --project packages/backend",
+    "typecheck": "npm run typecheck:shared && npm run typecheck:frontend && npm run typecheck:backend",
+    "test": "vitest run packages/shared --passWithNoTests"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "js-yaml": "^4.1.0",
+    "prettier": "^3.3.3",
+    "prettier-plugin-svelte": "^3.4.0",
+    "typescript": "5.5.4",
+    "vitest": "^4.1.0"
+  }
+}

@@ -1,0 +1,4500 @@
+[
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "knative-serving-v1-revision"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Revision"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "knative-serving-v1-revision"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Revision"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Service"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "knative-serving-v1-revision"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Revision"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "knative-serving-v1-route"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Route"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "knative-serving-v1-route"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Route"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "URL"
+        },
+        {
+          "name": "Traffic"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "knative-serving-v1-route"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Route"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "knative-serving-v1-service"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Service"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "knative-serving-v1-service"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Service"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "URL"
+        },
+        {
+          "name": "Generation"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "knative-serving-v1-service"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "serving.knative.dev",
+        "apiVersion": "v1",
+        "kind": "Service"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-apps-v1-daemonset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "DaemonSet"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-apps-v1-daemonset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "DaemonSet"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-apps-v1-daemonset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "DaemonSet"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-apps-v1-deployment"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "Deployment"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-apps-v1-deployment"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "Deployment"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-apps-v1-deployment"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "Deployment"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-apps-v1-replicaset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "ReplicaSet"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-apps-v1-replicaset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "ReplicaSet"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-apps-v1-replicaset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "ReplicaSet"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-apps-v1-statefulset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "StatefulSet"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-apps-v1-statefulset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "StatefulSet"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-apps-v1-statefulset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps",
+        "apiVersion": "v1",
+        "kind": "StatefulSet"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-autoscaling-v2-horizontalpodautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling",
+        "apiVersion": "v2",
+        "kind": "HorizontalPodAutoscaler"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-autoscaling-v2-horizontalpodautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling",
+        "apiVersion": "v2",
+        "kind": "HorizontalPodAutoscaler"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-autoscaling-v2-horizontalpodautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling",
+        "apiVersion": "v2",
+        "kind": "HorizontalPodAutoscaler"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-batch-v1-cronjob"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "CronJob"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-batch-v1-cronjob"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "CronJob"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Schedule"
+        },
+        {
+          "name": "Suspend"
+        },
+        {
+          "name": "Concurrency policy"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-batch-v1-cronjob"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "CronJob"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Schedule"
+        },
+        {
+          "name": "Suspend"
+        },
+        {
+          "name": "Concurrency policy"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-batch-v1-job"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "Job"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-batch-v1-job"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "Job"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-batch-v1-job"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "batch",
+        "apiVersion": "v1",
+        "kind": "Job"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-configmap"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ConfigMap"
+      },
+      "type": "Data"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-configmap"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ConfigMap"
+      },
+      "columns": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Type"
+        },
+        {
+          "name": "Size"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-configmap"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ConfigMap"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Type"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Data"
+        },
+        {
+          "name": "Binary data"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-node"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Node"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-node"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Node"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-node"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Node"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolume"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolume"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolume"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolume"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolume"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolume"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolumeclaim"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolumeclaim"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-persistentvolumeclaim"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-pod"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Pod"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-pod"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Pod"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-pod"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Pod"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-replicationcontroller"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ReplicationController"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-replicationcontroller"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ReplicationController"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-replicationcontroller"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ReplicationController"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Node selector"
+        },
+        {
+          "name": "Tolerations"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Restart policy"
+        },
+        {
+          "name": "Active deadline seconds"
+        },
+        {
+          "name": "Pod IP"
+        },
+        {
+          "name": "Host IP"
+        },
+        {
+          "name": "Node"
+        },
+        {
+          "name": "Image pull secret"
+        },
+        {
+          "name": "PodDisruptionBudget"
+        },
+        {
+          "name": "Containers",
+          "type": "table",
+          "table": {
+            "columns": [
+              {
+                "name": "Name"
+              },
+              {
+                "name": "Image"
+              },
+              {
+                "name": "State"
+              },
+              {
+                "name": "Restarts"
+              },
+              {
+                "name": "Started"
+              },
+              {
+                "name": "Finished"
+              },
+              {
+                "name": "Duration"
+              },
+              {
+                "name": "Exit code"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Environment"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-secret"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Secret"
+      },
+      "type": "Data"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-secret"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Secret"
+      },
+      "columns": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Type"
+        },
+        {
+          "name": "Size"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-secret"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "Secret"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Type"
+        },
+        {
+          "name": "Labels"
+        },
+        {
+          "name": "Annotations"
+        },
+        {
+          "name": "Data"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-core-v1-serviceaccount"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ServiceAccount"
+      },
+      "type": "RBAC"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-core-v1-serviceaccount"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ServiceAccount"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-core-v1-serviceaccount"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "core",
+        "apiVersion": "v1",
+        "kind": "ServiceAccount"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-policy-v1-poddisruptionbudget"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "policy",
+        "apiVersion": "v1",
+        "kind": "PodDisruptionBudget"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-policy-v1-poddisruptionbudget"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "policy",
+        "apiVersion": "v1",
+        "kind": "PodDisruptionBudget"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-policy-v1-poddisruptionbudget"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "policy",
+        "apiVersion": "v1",
+        "kind": "PodDisruptionBudget"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-storage-v1-storageclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "StorageClass"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-storage-v1-storageclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "StorageClass"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-storage-v1-storageclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "StorageClass"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshot"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshot"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshot"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshot"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshot"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshot"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotClass"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotClass"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotclass"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotClass"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotcontent"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotContent"
+      },
+      "type": "Storage"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotcontent"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotContent"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "kubernetes-storage-v1-volumesnapshotcontent"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "storage.k8s.io",
+        "apiVersion": "v1",
+        "kind": "VolumeSnapshotContent"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-apps-v1-deploymentconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps.openshift.io",
+        "apiVersion": "v1",
+        "kind": "DeploymentConfig"
+      },
+      "type": "Workload"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-apps-v1-deploymentconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps.openshift.io",
+        "apiVersion": "v1",
+        "kind": "DeploymentConfig"
+      },
+      "columns": [
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status",
+          "type": "status",
+          "path": "status.phase"
+        },
+        {
+          "name": "Ready",
+          "width": "short",
+          "type": "conditions"
+        },
+        {
+          "name": "Restarts",
+          "type": "sum",
+          "width": "short",
+          "path": "status.containerStatuses.*.restartCount"
+        },
+        {
+          "name": "Owner",
+          "type": "owners",
+          "path": "metadata.ownerReferences"
+        },
+        {
+          "name": "Memory",
+          "type": "memory",
+          "width": "short"
+        },
+        {
+          "name": "CPU",
+          "type": "cpu",
+          "width": "short"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-apps-v1-deploymentconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "apps.openshift.io",
+        "apiVersion": "v1",
+        "kind": "DeploymentConfig"
+      },
+      "fields": [
+        {
+          "name": "Name"
+        },
+        {
+          "name": "Namespace"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Created at"
+        },
+        {
+          "name": "Owner"
+        },
+        {
+          "name": "Status"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-autoscaling-v1beta1-machineautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineAutoscaler"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-autoscaling-v1beta1-machineautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineAutoscaler"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-autoscaling-v1beta1-machineautoscaler"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "autoscaling.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineAutoscaler"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-build-v1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Build"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-build-v1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Build"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-build-v1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Build"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-build-v1-buildconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "BuildConfig"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-build-v1-buildconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "BuildConfig"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-build-v1-buildconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "build.openshift.io",
+        "apiVersion": "v1",
+        "kind": "BuildConfig"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-image-v1-imagestream"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStream"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-image-v1-imagestream"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStream"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-image-v1-imagestream"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStream"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-image-v1-imagestreamtag"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStreamTag"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-image-v1-imagestreamtag"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStreamTag"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-image-v1-imagestreamtag"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "image.openshift.io",
+        "apiVersion": "v1",
+        "kind": "ImageStreamTag"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machine"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "Machine"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machine"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "Machine"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machine"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "Machine"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machinehealthcheck"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineHealthCheck"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machinehealthcheck"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineHealthCheck"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machinehealthcheck"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineHealthCheck"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machineset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineSet"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machineset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineSet"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-machine-v1beta1-machineset"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machine.openshift.io",
+        "apiVersion": "v1beta1",
+        "kind": "MachineSet"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfig"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfig"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfig"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfig"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfigpool"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfigPool"
+      },
+      "type": "Compute"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfigpool"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfigPool"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-machineconfiguration-v1-machineconfigpool"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "machineconfiguration.openshift.io",
+        "apiVersion": "v1",
+        "kind": "MachineConfigPool"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-user-v1-group"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Group"
+      },
+      "type": "RBAC"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-user-v1-group"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Group"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-user-v1-group"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "Group"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "openshift-user-v1-user"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "User"
+      },
+      "type": "RBAC"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "openshift-user-v1-user"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "User"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "openshift-user-v1-user"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "user.openshift.io",
+        "apiVersion": "v1",
+        "kind": "User"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "operators-core-v1alpha1-catalogsource"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "CatalogSource"
+      },
+      "type": "Operators"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "operators-core-v1alpha1-catalogsource"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "CatalogSource"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Display name"
+        },
+        {
+          "name": "Publisher"
+        },
+        {
+          "name": "Availability"
+        },
+        {
+          "name": "Endpoint"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "operators-core-v1alpha1-catalogsource"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "CatalogSource"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Display name"
+        },
+        {
+          "name": "Publisher"
+        },
+        {
+          "name": "Availability"
+        },
+        {
+          "name": "Endpoint"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "operators-core-v1alpha1-clusterserviceversion"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "ClusterServiceVersion"
+      },
+      "type": "Operators"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "operators-core-v1alpha1-clusterserviceversion"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "ClusterServiceVersion"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Managed namespaces"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Last updated"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "operators-core-v1alpha1-clusterserviceversion"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "ClusterServiceVersion"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Managed namespaces"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Last updated"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "operators-core-v1alpha1-subscription"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "Subscription"
+      },
+      "type": "Operators"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "operators-core-v1alpha1-subscription"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "Subscription"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "operators-core-v1alpha1-subscription"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "operators.coreos.com",
+        "apiVersion": "v1alpha1",
+        "kind": "Subscription"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Installed version"
+        },
+        {
+          "name": "Starting version"
+        },
+        {
+          "name": "CatalogSource"
+        },
+        {
+          "name": "Installation plan"
+        },
+        {
+          "name": "Conditions"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "operators-packages-v1-packagemanifest"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "packages.operators.coreos.com",
+        "apiVersion": "v1",
+        "kind": "PackageManifest"
+      },
+      "type": "Operators"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "operators-packages-v1-packagemanifest"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "packages.operators.coreos.com",
+        "apiVersion": "v1",
+        "kind": "PackageManifest"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Display name"
+        },
+        {
+          "name": "Provider"
+        },
+        {
+          "name": "Catalog source"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "operators-packages-v1-packagemanifest"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "packages.operators.coreos.com",
+        "apiVersion": "v1",
+        "kind": "PackageManifest"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Display name"
+        },
+        {
+          "name": "Provider"
+        },
+        {
+          "name": "Latest version"
+        },
+        {
+          "name": "Catalog source"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "Build"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "Build"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Output"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "Build"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Output"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "BuildRun"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "BuildRun"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Started"
+        },
+        {
+          "name": "Finished"
+        },
+        {
+          "name": "Duration"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "shipwright-core-v1alpha1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1alpha1",
+        "kind": "BuildRun"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Started"
+        },
+        {
+          "name": "Finished"
+        },
+        {
+          "name": "Duration"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "Build"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "Build"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Output"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-build"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "Build"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Output"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "BuildRun"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "BuildRun"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Started"
+        },
+        {
+          "name": "Finished"
+        },
+        {
+          "name": "Duration"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "shipwright-core-v1beta1-buildrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "shipwright.io",
+        "apiVersion": "v1beta1",
+        "kind": "BuildRun"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        },
+        {
+          "name": "Status"
+        },
+        {
+          "name": "Started"
+        },
+        {
+          "name": "Finished"
+        },
+        {
+          "name": "Duration"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "tekton-core-v1-pipeline"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Pipeline"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "tekton-core-v1-pipeline"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Pipeline"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "tekton-core-v1-pipeline"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Pipeline"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "tekton-core-v1-pipelinerun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "PipelineRun"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "tekton-core-v1-pipelinerun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "PipelineRun"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "tekton-core-v1-pipelinerun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "PipelineRun"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "tekton-core-v1-task"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Task"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "tekton-core-v1-task"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Task"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "tekton-core-v1-task"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "Task"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "tekton-core-v1-taskrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "TaskRun"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "tekton-core-v1-taskrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "TaskRun"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "tekton-core-v1-taskrun"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1",
+        "kind": "TaskRun"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "Resource",
+    "metadata": {
+      "name": "tekton-core-v1beta1-clustertask"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1beta1",
+        "kind": "ClusterTask"
+      },
+      "type": "CICD"
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceTable",
+    "metadata": {
+      "name": "tekton-core-v1beta1-clustertask"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1beta1",
+        "kind": "ClusterTask"
+      },
+      "columns": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Created",
+          "type": "datetime",
+          "path": "metadata.creationTimestamp"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "deskription.io/v1alpha1",
+    "kind": "ResourceDetails",
+    "metadata": {
+      "name": "tekton-core-v1beta1-clustertask"
+    },
+    "spec": {
+      "selector": {
+        "apiGroup": "tekton.dev",
+        "apiVersion": "v1beta1",
+        "kind": "ClusterTask"
+      },
+      "fields": [
+        {
+          "name": "Namespace",
+          "path": "metadata.namespace"
+        },
+        {
+          "name": "Name",
+          "path": "metadata.name"
+        },
+        {
+          "name": "Labels",
+          "path": "metadata.labels"
+        },
+        {
+          "name": "Annotations",
+          "path": "metadata.annotations"
+        }
+      ]
+    }
+  }
+]

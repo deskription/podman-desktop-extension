@@ -1,0 +1,25 @@
+{
+  "name": "deskription",
+  "displayName": "Deskription",
+  "description": "Render Kubernetes resources (including CRDs) from Deskription definitions",
+  "version": "0.1.0",
+  "icon": "icon.png",
+  "publisher": "deskription",
+  "license": "Apache-2.0",
+  "private": true,
+  "engines": {
+    "podman-desktop": ">=1.10.0"
+  },
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "vite build",
+    "watch": "vite --mode development build -w"
+  },
+  "dependencies": {
+    "@deskription/shared": "*",
+    "@kubernetes/client-node": "^1.4.0"
+  },
+  "devDependencies": {
+    "@podman-desktop/api": "^1.20.0"
+  }
+}
